@@ -7,6 +7,3 @@ user_repo = UserDataAccess()
 role_repo = RoleDataAccess()
 user_business_logic = UserBusinessLogic(user_data_access=user_repo, role_data_access=role_repo)
 main_view = MainView(UserBusinessLogic(user_data_access=user_repo, role_data_access=role_repo))
-
-
-# Fake comment!
